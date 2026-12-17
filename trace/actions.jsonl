@@ -1,0 +1,10 @@
+{"utc":"2026-12-17T15:49Z","action":"review","detail":"Read the original diagonal-cost model and tested nonconstant matched entries. Two-site cut disagrees with bounded log ratio. Checked smooth record vectors on short windows; code in windows.py."}
+{"utc":"2026-12-17T15:51:50Z","action":"publication","detail":"Review #2358 posted: counterexample and smooth-cut replacement using a two-copy record isometry."}
+{"utc":"2026-12-17T18:57:21Z","action":"follow-up","detail":"Maintainer invitation in #2358 to submit the repair as a separate solution building on #2303."}
+{"utc":"2026-12-17T18:58Z","action":"read","detail":"Checked current PC-3101 statement, original proof f9ee694, review, associated sources and submission form. No registered full exponent claim."}
+{"utc":"2026-12-17T18:59Z","action":"search","detail":"Checked PC-3101 public solutions and issue list. Scoped Lean checker URL returned HTTP 401. Checked previous local test evidence."}
+{"utc":"2026-12-17T19:00Z","action":"write","detail":"Reworked mutual information comparison by preserving original joint entropy and using marginal unitality. Record overhead reduced to twice the record entropy. Extracted finite constants."}
+{"utc":"2026-12-17T19:01Z","action":"check","detail":"Repeated counterexample, log ratio 4.581814409976977, and 87296 local words including outer neighbors."}
+{"utc":"2026-12-17T19:02Z","action":"write","detail":"Completed analytic proof. Added separate finite sector and conditional mutual information controls, including varying potentials and a Bell kernel."}
+{"utc":"2026-12-17T19:03Z","action":"check","detail":"16 contact checks; 5 window lengths. Checked core product and original-marginal inequality on non-diagonal mixed states. First PDF build lacked lmodern.sty."}
+{"utc":"2026-12-17T19:04Z","action":"check","detail":"Typeset with mathptmx. Added exact four-compression test, rejected nonunitary control. Ran windows.py, bond.py and finite.py with assertions and saved stdout in results/."}

@@ -1,0 +1,1 @@
+Written partial result. The official Lean checker concerns the general conjecture. No Solution.lean for that statement is submitted; no official verdict or score claimed. See results/ for local finite checks.

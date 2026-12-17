@@ -1,0 +1,6 @@
+contact cases 16 maximum fraction of (2) with J <= 1 0.03577551707867563
+L 1 initial MI 1.352982 energy norm times L^2 0.711166
+L 2 initial MI 1.31348 energy norm times L^2 0.94267
+L 3 initial MI 1.349168 energy norm times L^2 1.055416
+L 5 initial MI 1.352813 energy norm times L^2 1.197816
+L 8 initial MI 1.355423 energy norm times L^2 1.245894
